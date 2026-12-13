@@ -4,6 +4,8 @@ A small Windows program that installs an own **Polish translation** into Path of
 (dialogues, quests, UI, skill/passive/stat texts — about 139k strings). Item names, affixes,
 uniques and item classes stay in English so loot filters and trade search keep working.
 
+[![Pobierz / Download](https://img.shields.io/badge/Pobierz%20%2F%20Download-najnowsza%20wersja%20%2F%20latest-2EA043?style=for-the-badge&logo=github)](../../releases/latest)
+
 - **Users:** [docs/USER_GUIDE_EN.md](docs/USER_GUIDE_EN.md) · po polsku: [docs/USER_GUIDE_PL.md](docs/USER_GUIDE_PL.md)
 - **Developer:** grandedios
 
@@ -28,6 +30,14 @@ uniques and item classes stay in English so loot filters and trade search keep w
 3. In the game, set the language to **English**.
 
 To go back to English, click **Restore English**. After a game update, click **Build and install** again.
+
+## Wsparcie / Support
+
+Jeśli spolszczenie Ci się przydało, możesz postawić mi kawę ☕
+
+If you like the translation, you can buy me a coffee ☕
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/grandedios)
 
 ## Licenses
 
